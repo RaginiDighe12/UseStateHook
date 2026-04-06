@@ -1,0 +1,18 @@
+.main-container{
+  border:1px solid #000;
+  border-radius:10px;
+  width:350px;
+  margin:10px;
+  text-align:center;
+  height:400px;
+
+  
+}
+.product-price{
+    font-size:20px;
+    font-weight:bold;
+    color:#333;
+}
+.product-image{
+    margin-top:10x;
+}
